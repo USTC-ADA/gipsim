@@ -1,0 +1,10 @@
+CompileFlags:
+    Remove:
+        -   -fprofile-prefix-path=*
+        -   -fprofile-generate=*
+        -   -fprofile-update=*
+        -   -fprofile-use=*
+        -   -fprofile-correction=*
+        -   -fprofile-partial-training
+    Add:
+        -   -DDETAILED_STATS=1

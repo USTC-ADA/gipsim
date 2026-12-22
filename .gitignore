@@ -1,0 +1,8 @@
+.cache
+.venv
+.vscode
+.DS_Store
+__pycache__
+
+build
+/debug/trace
